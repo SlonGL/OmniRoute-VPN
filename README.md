@@ -58,7 +58,7 @@ The app is free for everyone, with no sign-up and no analytics. Access to server
 
 ## Support
 
-[Support page](https://omniroute-config.website.yandexcloud.net/support) · Telegram [@pawlunja](https://t.me/pawlunja)
+[Support page](https://omniroute-config.website.yandexcloud.net/support) · Telegram [@pawlunja](https://t.me/pawlunja) · [@itc_sup](https://t.me/itc_sup)
 
 For VPN providers: [omniroute-config.website.yandexcloud.net](https://omniroute-config.website.yandexcloud.net/)
 
