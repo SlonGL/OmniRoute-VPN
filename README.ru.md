@@ -58,7 +58,7 @@ OmniRoute VPN собирает ссылки доступа и ключи все�
 
 ## Поддержка
 
-[Страница поддержки](https://omniroute-config.website.yandexcloud.net/support) · Telegram [@pawlunja](https://t.me/pawlunja)
+[Страница поддержки](https://omniroute-config.website.yandexcloud.net/support) · Telegram [@pawlunja](https://t.me/pawlunja) · [@itc_sup](https://t.me/itc_sup)
 
 Для VPN-провайдеров: [omniroute-config.website.yandexcloud.net](https://omniroute-config.website.yandexcloud.net/)
 
