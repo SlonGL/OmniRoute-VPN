@@ -31,7 +31,7 @@ while [[ $# -gt 0 ]]; do
 done
 
 if [[ -z "$VERSION" || -z "$PLATFORM" || ${#FILES[@]} -eq 0 ]]; then
-  echo "Использование: $0 --version 1.2.3 --platform android|tv|windows|linux|macos FILE..." >&2
+  echo "Использование: $0 --version 1.2.3 --platform android|wear|tv|windows|linux|macos FILE..." >&2
   exit 2
 fi
 if ! [[ "$VERSION" =~ ^[0-9]+(\.[0-9]+){1,2}$ ]]; then

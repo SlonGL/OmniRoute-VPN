@@ -15,6 +15,7 @@ OmniRoute VPN собирает ссылки доступа и ключи все�
 |---|---|---|
 | Android-телефон и планшет (8.0+) | [OmniRoute-VPN-android.apk](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/OmniRoute-VPN-android.apk) | [Инструкция](docs/ru/install-android.md) |
 | Android TV / Google TV (8.0+) | тот же APK | [Инструкция](docs/ru/install-android-tv.md) |
+| Часы Wear OS 3+ (пульт для телефона) | [OmniRoute-VPN-wear.apk](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/OmniRoute-VPN-wear.apk) | [Инструкция](docs/ru/install-wear-os.md) |
 | Windows 10/11 (x64) | скоро | [Инструкция](docs/ru/install-windows.md) |
 | Linux (x64): .deb, .rpm, AppImage | скоро | [Инструкция](docs/ru/install-linux.md) |
 | macOS | App Store | [Инструкция](docs/ru/install-macos.md) |
@@ -48,6 +49,7 @@ OmniRoute VPN собирает ссылки доступа и ключи все�
 **Всегда под рукой**
 - Виджеты и плитка в быстрых настройках, статистика трафика хранится на устройстве
 - Android TV: ссылку доступа можно отправить с телефона на телевизор по домашней сети
+- Часы Wear OS: статус, включение VPN и выбор сервера с часов, плитка и значок на циферблате
 - Диагностика сети и отчёт для поддержки
 
 ## Бесплатно и приватно
