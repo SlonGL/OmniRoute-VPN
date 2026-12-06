@@ -2,7 +2,7 @@
 
 [Русский](../ru/install-android-tv.md) · [← Back to overview](../../README.md)
 
-Android TV 8.0 or later is required. It uses the same file as the phone.
+Android TV 8.0 or later is required. File: [OmniRoute-VPN-android.apk](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/OmniRoute-VPN-android.apk) (the same as for the phone).
 
 ## Option 1. The Downloader app
 
