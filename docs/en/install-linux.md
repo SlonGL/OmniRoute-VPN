@@ -2,9 +2,7 @@
 
 [Русский](../ru/install-linux.md) · [← Back to overview](../../README.md)
 
-> The Linux version is in progress. Below is how it will install once released; details may change.
-
-64-bit Linux (x86_64) with systemd is required.
+64-bit Linux (x86_64) with systemd and a graphical desktop (GNOME, KDE, Xfce, Cinnamon and others) is required.
 
 **Ubuntu, Debian, Mint** — download [omniroute-vpn_amd64.deb](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/omniroute-vpn_amd64.deb) and run:
 ```sh
@@ -16,12 +14,12 @@ sudo apt install ./omniroute-vpn_amd64.deb
 sudo dnf install ./omniroute-vpn.x86_64.rpm
 ```
 
-**Other distributions** — download [OmniRoute-VPN-x86_64.AppImage](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/OmniRoute-VPN-x86_64.AppImage), then:
-```sh
-chmod +x OmniRoute-VPN-x86_64.AppImage
-./OmniRoute-VPN-x86_64.AppImage
-```
+Open **OmniRoute VPN** from the applications menu (or run `omniroute-vpn`).
 
-The VPN needs access to network settings. The .deb and .rpm packages set this up themselves; the AppImage asks for the administrator password on the first connection.
+On the first connection the system asks for the administrator password: it is needed to create the VPN network adapter. It is asked once while the app is running.
 
-**Updating:** install the new package the same way. **Uninstalling:** `sudo apt remove omniroute-vpn` or `sudo dnf remove omniroute-vpn`.
+Closing the window keeps the app and the VPN running: in the tray if there is one, otherwise the window is minimized. To quit completely, use the tray icon menu or run `pkill -f omniroute-vpn`.
+
+`omniroute://` links from a provider's website open in the app.
+
+**Updating:** install the new package the same way; your settings are kept. **Uninstalling:** `sudo apt remove omniroute-vpn` or `sudo dnf remove omniroute-vpn`.

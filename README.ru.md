@@ -17,7 +17,7 @@ OmniRoute VPN собирает ссылки доступа и ключи все�
 | Android TV / Google TV (8.0+) | [OmniRoute-VPN-android.apk](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/OmniRoute-VPN-android.apk) | [Инструкция](docs/ru/install-android-tv.md) |
 | Часы Wear OS 3+ (пульт для телефона) | [OmniRoute-VPN-wear.apk](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/OmniRoute-VPN-wear.apk) | [Инструкция](docs/ru/install-wear-os.md) |
 | Windows 10/11 (x64) | [OmniRoute-VPN-windows-x64.msi](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/OmniRoute-VPN-windows-x64.msi) | [Инструкция](docs/ru/install-windows.md) |
-| Linux (x64): .deb, .rpm, AppImage | ожидается скоро | [Инструкция](docs/ru/install-linux.md) |
+| Linux (x64): .deb, .rpm | [omniroute-vpn_amd64.deb](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/omniroute-vpn_amd64.deb) · [omniroute-vpn.x86_64.rpm](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/omniroute-vpn.x86_64.rpm) | [Инструкция](docs/ru/install-linux.md) |
 | macOS | [App Store](https://apps.apple.com/app/id6828382201) | [Инструкция](docs/ru/install-macos.md) |
 | iPhone, iPad, Apple Watch | [App Store](https://apps.apple.com/app/id6828382201) | — |
 
