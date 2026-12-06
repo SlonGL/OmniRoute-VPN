@@ -16,7 +16,7 @@ This repository holds the app description and installation files for devices whe
 | Android phone and tablet (8.0+) | [OmniRoute-VPN-android.apk](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/OmniRoute-VPN-android.apk) | [Guide](docs/en/install-android.md) |
 | Android TV / Google TV (8.0+) | the same APK | [Guide](docs/en/install-android-tv.md) |
 | Wear OS 3+ watches (remote for the phone) | [OmniRoute-VPN-wear.apk](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/OmniRoute-VPN-wear.apk) | [Guide](docs/en/install-wear-os.md) |
-| Windows 10/11 (x64) | coming soon | [Guide](docs/en/install-windows.md) |
+| Windows 10/11 (x64) | [OmniRoute-VPN-windows-x64.msi](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/OmniRoute-VPN-windows-x64.msi) | [Guide](docs/en/install-windows.md) |
 | Linux (x64): .deb, .rpm, AppImage | coming soon | [Guide](docs/en/install-linux.md) |
 | macOS | App Store | [Guide](docs/en/install-macos.md) |
 | iPhone, iPad, Apple Watch | [App Store](https://apps.apple.com/app/id6828382201) | — |
