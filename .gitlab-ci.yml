@@ -1,0 +1,29 @@
+# GitLab CI — только ручной запуск. На push и merge request конвейеры не создаются.
+#
+# Синхронизация GitHub → GitLab по вебхуку (вариант А) ВЫКЛЮЧЕНА, пока в
+# Settings → CI/CD → Variables нет MIRROR_SYNC_ENABLED = true. Основной путь — скрипт на Mac.
+# Переменные (Protected, Masked):
+#   GITHUB_MIRROR_TOKEN — fine-grained токен GitHub, Contents: Read на этот репозиторий
+#   GITLAB_MIRROR_TOKEN — личный токен GitLab (scope write_repository)
+# Здесь только синхронизация: сборки выпуска живут в OmniRouteAndroid.
+
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "trigger" && $MIRROR_SYNC_ENABLED == "true"
+    - when: never
+
+variables:
+  GITHUB_REPO: SlonGL/OmniRoute-VPN
+
+mirror-sync:
+  image: alpine:3.21
+  variables:
+    GIT_STRATEGY: none
+  resource_group: mirror-sync
+  timeout: 15m
+  script:
+    - apk add --no-cache git > /dev/null
+    - git init -q --bare /tmp/m.git && cd /tmp/m.git
+    - git fetch -q --no-tags "https://x-access-token:${GITHUB_MIRROR_TOKEN}@github.com/${GITHUB_REPO}.git" '+refs/heads/*:refs/heads/*' '+refs/tags/*:refs/tags/*'
+    # Без «+»: только fast-forward. Разошедшиеся ветки остаются как есть, их сведёт скрипт на Mac.
+    - git push --porcelain "https://oauth2:${GITLAB_MIRROR_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git" 'refs/heads/*:refs/heads/*' 'refs/tags/*:refs/tags/*' || echo "Часть веток не перенесена (разошлись)"
