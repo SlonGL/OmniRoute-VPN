@@ -21,7 +21,7 @@ OmniRoute VPN собирает ссылки доступа и ключи все�
 | macOS | [App Store](https://apps.apple.com/app/id6828382201) | [Инструкция](docs/ru/install-macos.md) |
 | iPhone, iPad, Apple Watch | [App Store](https://apps.apple.com/app/id6828382201) | — |
 
-К каждой версии приложен файл `SHA256SUMS` для проверки загрузок. Все файлы всех версий — на странице [Releases](https://github.com/SlonGL/OmniRoute-VPN/releases).
+К каждой версии приложен файл `SHA256SUMS` для проверки загрузок. Здесь хранится только последняя версия, все её файлы — на странице [Releases](https://github.com/SlonGL/OmniRoute-VPN/releases).
 
 ## Возможности
 

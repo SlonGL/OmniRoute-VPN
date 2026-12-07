@@ -21,7 +21,7 @@ This repository holds the app description and installation files for devices whe
 | macOS | [App Store](https://apps.apple.com/app/id6828382201) | [Guide](docs/en/install-macos.md) |
 | iPhone, iPad, Apple Watch | [App Store](https://apps.apple.com/app/id6828382201) | — |
 
-Every release has a `SHA256SUMS` file to check the downloads. All files of all versions are on the [Releases](https://github.com/SlonGL/OmniRoute-VPN/releases) page.
+Every release has a `SHA256SUMS` file to check the downloads. Only the latest version is kept; all its files are on the [Releases](https://github.com/SlonGL/OmniRoute-VPN/releases) page.
 
 ## Features
 
