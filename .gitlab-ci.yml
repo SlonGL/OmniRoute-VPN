@@ -4,7 +4,7 @@
 # Settings → CI/CD → Variables нет MIRROR_SYNC_ENABLED = true. Основной путь — скрипт на Mac.
 # Переменные (Protected, Masked):
 #   GITHUB_MIRROR_TOKEN — fine-grained токен GitHub, Contents: Read на этот репозиторий
-#   GITLAB_MIRROR_TOKEN — токен проекта GitLab (Maintainer, write_repository)
+#   GITLAB_MIRROR_TOKEN — личный токен GitLab (scope write_repository)
 # Здесь только синхронизация: сборки выпуска живут в OmniRouteAndroid.
 
 workflow:
