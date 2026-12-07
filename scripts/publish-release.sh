@@ -8,12 +8,17 @@
 #   - создаёт релиз v<версия>, если его ещё нет (иначе дополняет существующий);
 #   - загружает файлы (одноимённые заменяются);
 #   - обновляет SHA256SUMS (строки других платформ сохраняются);
-#   - пишет latest-<платформа>.json для проверки обновлений в приложении.
+#   - пишет latest-<платформа>.json для проверки обновлений в приложении;
+#   - удаляет более старые релизы и их теги (храним только последнюю версию).
+#     Старый релиз удаляется, только когда в новом уже есть все его платформы
+#     (по latest-*.json): задания выкладывают файлы по очереди, и пока, например,
+#     MSI ещё не загружен, прошлая версия остаётся. Более новые релизы не трогаются.
 #
 # Нужен gh (GitHub CLI) и доступ на запись к репозиторию:
 #   локально — gh auth login; в GitHub Actions — GH_TOKEN=${{ secrets.DOWNLOADS_TOKEN }}.
 # Переменные: OMNI_DOWNLOADS_REPO (по умолчанию SlonGL/OmniRoute-VPN),
-#   OMNI_RELEASE_DRAFT=1 — создать релиз черновиком.
+#   OMNI_RELEASE_DRAFT=1 — создать релиз черновиком,
+#   OMNI_KEEP_OLD_RELEASES=1 — не удалять старые релизы.
 set -euo pipefail
 
 REPO="${OMNI_DOWNLOADS_REPO:-SlonGL/OmniRoute-VPN}"
@@ -25,7 +30,7 @@ while [[ $# -gt 0 ]]; do
   case "$1" in
     --version) VERSION="${2#v}"; shift 2 ;;
     --platform) PLATFORM="$2"; shift 2 ;;
-    -h|--help) sed -n '2,17p' "$0"; exit 0 ;;
+    -h|--help) sed -n '2,22p' "$0"; exit 0 ;;
     *) FILES+=("$1"); shift ;;
   esac
 done
@@ -97,3 +102,30 @@ EOF
 echo "Загружаю: ${FILES[*]##*/} SHA256SUMS latest-$PLATFORM.json"
 gh release upload "$TAG" --repo "$REPO" --clobber "${FILES[@]}" "$WORK/SHA256SUMS" "$WORK/latest-$PLATFORM.json"
 echo "Готово: https://github.com/$REPO/releases/tag/$TAG"
+
+# --- Храним только последнюю версию ---
+[[ "${OMNI_KEEP_OLD_RELEASES:-0}" == "1" ]] && exit 0
+
+# Через REST (gh api): работает и там, где GraphQL недоступен.
+platforms_of() {  # платформы релиза по файлам latest-<платформа>.json
+  gh api "repos/$REPO/releases/tags/$1" \
+    --jq '.assets[].name | select(test("^latest-.+\\.json$")) | sub("^latest-"; "") | sub("\\.json$"; "")' | sort -u
+}
+
+mine="$(platforms_of "$TAG")"
+gh api "repos/$REPO/releases?per_page=100" --jq '.[] | "\(.id) \(.tag_name)"' |
+while read -r id old; do
+  [[ "$old" == "$TAG" ]] && continue
+  [[ "$old" =~ ^v[0-9]+(\.[0-9]+){1,2}$ ]] || continue
+  # только версии ниже текущей
+  lowest="$(printf '%s\n%s\n' "${old#v}" "$VERSION" | sort -V | head -n1)"
+  [[ "$lowest" == "${old#v}" ]] || continue
+  missing="$(comm -23 <(platforms_of "$old") <(printf '%s\n' "$mine"))"
+  if [[ -n "$missing" ]]; then
+    echo "Оставляю $old: в $TAG ещё нет платформ: $(echo $missing)"
+    continue
+  fi
+  echo "Удаляю старый релиз $old и его тег"
+  gh api -X DELETE "repos/$REPO/releases/$id" >/dev/null
+  gh api -X DELETE "repos/$REPO/git/refs/tags/$old" >/dev/null 2>&1 || true
+done
