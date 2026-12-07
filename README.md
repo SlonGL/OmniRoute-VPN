@@ -18,8 +18,9 @@ This repository holds the app description and installation files for devices whe
 | Wear OS 3+ watches (remote for the phone) | ![v](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2FSlonGL%2FOmniRoute-VPN%2Freleases%2Flatest%2Fdownload%2Flatest-wear.json&query=%24.version&label=&prefix=v&color=2f80ed) | [OmniRoute-VPN-wear.apk](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/OmniRoute-VPN-wear.apk) | [Guide](docs/en/install-wear-os.md) |
 | Windows 10/11 (x64) | ![v](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2FSlonGL%2FOmniRoute-VPN%2Freleases%2Flatest%2Fdownload%2Flatest-windows.json&query=%24.version&label=&prefix=v&color=2f80ed) | [OmniRoute-VPN-windows-x64.msi](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/OmniRoute-VPN-windows-x64.msi) | [Guide](docs/en/install-windows.md) |
 | Linux (x64): .deb, .rpm | ![v](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2FSlonGL%2FOmniRoute-VPN%2Freleases%2Flatest%2Fdownload%2Flatest-linux.json&query=%24.version&label=&prefix=v&color=2f80ed) | [omniroute-vpn_amd64.deb](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/omniroute-vpn_amd64.deb) · [omniroute-vpn.x86_64.rpm](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/omniroute-vpn.x86_64.rpm) | [Guide](docs/en/install-linux.md) |
-| macOS | App Store | [App Store](https://apps.apple.com/app/id6828382201) | [Guide](docs/en/install-macos.md) |
-| iPhone, iPad, Apple Watch | App Store | [App Store](https://apps.apple.com/app/id6828382201) | — |
+| macOS | — | [App Store](https://apps.apple.com/app/id6828382201) | [Guide](docs/en/install-macos.md) |
+| iPhone, iPad, Apple Watch | — | [App Store](https://apps.apple.com/app/id6828382201) | — |
+| Apple TV (tvOS 17+) | — | [App Store](https://apps.apple.com/app/id6828382201) | — |
 
 Every release has a `SHA256SUMS` file to check the downloads. Only the latest version is kept; all its files are on the [Releases](https://github.com/SlonGL/OmniRoute-VPN/releases) page.
 
@@ -48,7 +49,7 @@ Every release has a `SHA256SUMS` file to check the downloads. Only the latest ve
 
 **Always at hand**
 - Widgets and quick settings tile, traffic statistics kept on the device
-- Android TV: send an access link from your phone to the TV over your home network
+- Android TV and Apple TV: send an access link from your phone to the TV over your home network
 - Wear OS watches: status, VPN on/off and server choice from the watch, a tile and a watch face complication
 - Network diagnostics and a report for support
 
