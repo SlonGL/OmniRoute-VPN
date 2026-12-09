@@ -4,7 +4,7 @@
 
 A 64-bit Linux system with systemd and a graphical desktop (GNOME, KDE, Xfce, Cinnamon and others) is required.
 
-Choose the package matching the computer architecture. Do not install x86_64 packages on ARM64 or vice versa.
+Choose the package matching the computer architecture. Do not install x86_64 packages on ARM64 or vice versa. Check it with `uname -m`: `x86_64` means Intel/AMD packages; `aarch64` means ARM64 packages.
 
 **Ubuntu, Debian, Mint — Intel/AMD (x86_64)**
 
