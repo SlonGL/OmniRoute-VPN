@@ -2,16 +2,40 @@
 
 [Русский](../ru/install-linux.md) · [← Back to overview](../../README.md)
 
-64-bit Linux (x86_64) with systemd and a graphical desktop (GNOME, KDE, Xfce, Cinnamon and others) is required.
+A 64-bit Linux system with systemd and a graphical desktop (GNOME, KDE, Xfce, Cinnamon and others) is required.
 
-**Ubuntu, Debian, Mint** — download [omniroute-vpn_amd64.deb](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/omniroute-vpn_amd64.deb) and run:
+Choose the package matching the computer architecture. Do not install x86_64 packages on ARM64 or vice versa.
+
+**Ubuntu, Debian, Mint — Intel/AMD (x86_64)**
+
+Download [omniroute-vpn_amd64.deb](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/omniroute-vpn_amd64.deb) and run:
+
 ```sh
 sudo apt install ./omniroute-vpn_amd64.deb
 ```
 
-**Fedora, openSUSE, RHEL** — download [omniroute-vpn.x86_64.rpm](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/omniroute-vpn.x86_64.rpm) and run:
+**Ubuntu, Debian, Mint — ARM64 (aarch64)**
+
+Download [omniroute-vpn_arm64.deb](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/omniroute-vpn_arm64.deb) and run:
+
+```sh
+sudo apt install ./omniroute-vpn_arm64.deb
+```
+
+**Fedora, openSUSE, RHEL — Intel/AMD (x86_64)**
+
+Download [omniroute-vpn.x86_64.rpm](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/omniroute-vpn.x86_64.rpm) and run:
+
 ```sh
 sudo dnf install ./omniroute-vpn.x86_64.rpm
+```
+
+**Fedora, openSUSE, RHEL — ARM64 (aarch64)**
+
+Download [omniroute-vpn.aarch64.rpm](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/omniroute-vpn.aarch64.rpm) and run:
+
+```sh
+sudo dnf install ./omniroute-vpn.aarch64.rpm
 ```
 
 Open **OmniRoute VPN** from the applications menu (or run `omniroute-vpn`).
