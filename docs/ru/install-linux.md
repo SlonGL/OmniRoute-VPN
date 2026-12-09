@@ -8,7 +8,9 @@
 
 **Ubuntu, Debian, Mint — Intel/AMD (x86_64)**
 
-Скачайте [omniroute-vpn_amd64.deb](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/omniroute-vpn_amd64.deb) и выполните:
+Скачайте [omniroute-vpn_amd64.deb](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/omniroute-vpn_amd64.deb). **Для установки через графический интерфейс:** откройте папку «Загрузки» и дважды щёлкните по скачанному файлу `.deb`. Дождитесь запуска Центра приложений Ubuntu (или графического установщика пакетов вашего рабочего стола), нажмите **«Установить»** и подтвердите действие паролем администратора. Если графический установщик не открылся, воспользуйтесь командой в терминале ниже.
+
+Для установки через терминал:
 
 ```sh
 sudo apt install ./omniroute-vpn_amd64.deb
@@ -16,7 +18,9 @@ sudo apt install ./omniroute-vpn_amd64.deb
 
 **Ubuntu, Debian, Mint — ARM64 (aarch64)**
 
-Скачайте [omniroute-vpn_arm64.deb](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/omniroute-vpn_arm64.deb) и выполните:
+Скачайте [omniroute-vpn_arm64.deb](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/omniroute-vpn_arm64.deb). **Для установки через графический интерфейс:** откройте папку «Загрузки» и дважды щёлкните по скачанному файлу `.deb`. Дождитесь запуска Центра приложений Ubuntu (или графического установщика пакетов вашего рабочего стола), нажмите **«Установить»** и подтвердите действие паролем администратора. Если графический установщик не открылся, воспользуйтесь командой в терминале ниже.
+
+Для установки через терминал:
 
 ```sh
 sudo apt install ./omniroute-vpn_arm64.deb
@@ -24,7 +28,9 @@ sudo apt install ./omniroute-vpn_arm64.deb
 
 **Fedora, openSUSE, RHEL — Intel/AMD (x86_64)**
 
-Скачайте [omniroute-vpn.x86_64.rpm](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/omniroute-vpn.x86_64.rpm) и выполните:
+Скачайте [omniroute-vpn.x86_64.rpm](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/omniroute-vpn.x86_64.rpm). **Для установки через графический интерфейс:** откройте папку «Загрузки» и дважды щёлкните по файлу `.rpm`. В GNOME воспользуйтесь открывшимся установщиком программ; в KDE Plasma — Discover, если он предлагает установку пакетов. Нажмите **«Установить»** и подтвердите действие паролем администратора. Если графический установщик недоступен, воспользуйтесь командой в терминале ниже.
+
+Для установки через терминал:
 
 ```sh
 sudo dnf install ./omniroute-vpn.x86_64.rpm
@@ -32,7 +38,9 @@ sudo dnf install ./omniroute-vpn.x86_64.rpm
 
 **Fedora, openSUSE, RHEL — ARM64 (aarch64)**
 
-Скачайте [omniroute-vpn.aarch64.rpm](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/omniroute-vpn.aarch64.rpm) и выполните:
+Скачайте [omniroute-vpn.aarch64.rpm](https://github.com/SlonGL/OmniRoute-VPN/releases/latest/download/omniroute-vpn.aarch64.rpm). **Для установки через графический интерфейс:** откройте папку «Загрузки» и дважды щёлкните по файлу `.rpm`. В GNOME воспользуйтесь открывшимся установщиком программ; в KDE Plasma — Discover, если он предлагает установку пакетов. Нажмите **«Установить»** и подтвердите действие паролем администратора. Если графический установщик недоступен, воспользуйтесь командой в терминале ниже.
+
+Для установки через терминал:
 
 ```sh
 sudo dnf install ./omniroute-vpn.aarch64.rpm
